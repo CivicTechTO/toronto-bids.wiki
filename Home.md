@@ -1,7 +1,7 @@
 # Contents
 
 * [[Communications]]
-* [[Documentaion]]
+* [[Documentation]]
 * [[Technical Risks]]
 * [[Design decisions]] (includes conventions)
 > * [[Database]]
