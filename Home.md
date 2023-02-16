@@ -1,6 +1,6 @@
 # Contents
 
-* [[Freedom Of Information Request]]
+* [[Communications]]
 * [[Technical Risks]]
 * [[Design decisions]] (includes conventions)
 > * [[Database]]
