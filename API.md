@@ -1,6 +1,6 @@
 ## API end points
 
-They all use https:// and GET returning JSON.
+They all use https:// and GET and all but the attachment return JSON.
 
 These have no arguments
 
@@ -20,10 +20,12 @@ All the arguments for list are optional
 
 /toronto-bids/api/description (document_id=int) => {description:string}
 
+The limit and offset arguments are optional.
+
 /toronto-bids/api/attachments(document_it=int, limit=int, offset=int) [{title:string, url:string}]}
 
 The attachment URL is designed to be an href target in a link. This is the format of the url field in the attachments payload.
 
-/toronto-bids/api/attachments/_document_id_/_filename_
+/toronto-bids/api/attachment/_document_id_/_filename_
 
 
