@@ -116,7 +116,7 @@ If the phrase contains no words that are in the index, the result is empty. The 
 
 /toronto-bids/api/description (document_id=int) => {description:string}
 
-/toronto-bids/api/attachments(document_it=int, limit=int, offset=int) [{title:string, url:string}]}
+/toronto-bids/api/attachments(document_id=int, limit=int, offset=int) [{title:string, url:string}]}
 
 The limit and offset arguments are optional in attachments.
 
