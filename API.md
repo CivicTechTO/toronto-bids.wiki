@@ -2,6 +2,8 @@
 
 They all use https:// and GET and all but the attachment return JSON.
 
+### Constants
+
 These have no arguments
 
 /toronto-bids/api/types => [{id:int, type:string}]
@@ -13,6 +15,8 @@ These have no arguments
 /toronto-bids/api/divisions => [{id:int,division:string}]
 
 /toronto-bids/api/buyers => [{id:int, name:string}]
+
+### Document List
 
 /toronto-bids/api/documents (call_number=string, type=string, division=string, commodity=string, commodity_type=string, division=string, posting_date_after=string, posting_date_before=string, closing_date_after=string, closing_date_before=string, buyer=string, search_text=string, limit=int, offset=int) => [{id:int, type:string, call_number:string, commodity:string, commodity_type:string, short_description:string, posting_date:yyyy/mm/dd, closing_date:yyyy/mm/dd, site_meeting:string, [{buyer:string, location:string}]}]
 
@@ -107,6 +111,8 @@ If the phrase contains no words that are in the index, the result is empty. The 
 
 
 If the phrase contains no words that are in the index, the result is empty. The words might not be in the index because of a combination of factors: if they do not exist in the text, are stopwords, or are shorter than the minimum length of indexed words.
+
+### Document Details
 
 /toronto-bids/api/description (document_id=int) => {description:string}
 
