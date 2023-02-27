@@ -18,7 +18,7 @@ These have no arguments
 
 ### Document List
 
-/toronto-bids/api/documents (call_number=string, type=string, division=string, commodity=string, commodity_type=string, posting_date_after=string, posting_date_before=string, closing_date_after=string, closing_date_before=string, buyer=string, search_text=string, limit=int, offset=int) => [{id:int, type:string, call_number:string, commodity:string, commodity_type:string, short_description:string, posting_date:yyyy/mm/dd, closing_date:yyyy/mm/dd, site_meeting:string, [{buyer:string, location:string}]}]
+/toronto-bids/api/documents (call_number=string, type=string, division=string, commodity=string, commodity_type=string, posting_date_after=string, posting_date_before=string, closing_date_after=string, closing_date_before=string, buyer=string, search_text=string, limit=int, offset=int) => [{document_id:int, type:string, call_number:string, commodity:string, commodity_type:string, short_description:string, posting_date:yyyy/mm/dd, closing_date:yyyy/mm/dd, site_meeting:string, [{buyer:string, location:string}]}]
 
 All the arguments for documents are optional.
 
