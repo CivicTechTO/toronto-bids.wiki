@@ -1,3 +1,5 @@
+> This is a work in progress, and subject to change, regularly.
+
 * We share updates in Slack (not on Tuesdays!)
 *  We commit code and documentation to Github (even if it's imperfect or not working!)
 *  We use our meeting time on Tuesdays to:
