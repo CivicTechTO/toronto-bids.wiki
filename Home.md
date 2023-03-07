@@ -1,5 +1,6 @@
 # Contents
 
+* [[How We Work]]
 * [[Communications]]
 * [[Documentation]]
 * [[Technical Risks]]
