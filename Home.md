@@ -9,6 +9,8 @@ The Toronto Bids Project is an initiative aimed at promoting transparency and ac
 * [[Pending Technical Decisions To Make]]
 
 
+***
+
 
 * [[Communications]]
 * [[Documentation]]
