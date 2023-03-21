@@ -1,6 +1,6 @@
 > This is a work in progress, and subject to change, regularly.
 
-* We share updates in Slack (not on Tuesdays!)
+* We share updates in Slack (https://civictechto.slack.com/archives/C04C6FPJDD4, #proj-torontobids)
 *  We commit code and documentation to Github (even if it's imperfect or not working!)
 *  We use our meeting time on Tuesdays to:
    * Subgroup 1: Onboard new people, and discuss high-level architecture (sometimes also strategy, comms)
