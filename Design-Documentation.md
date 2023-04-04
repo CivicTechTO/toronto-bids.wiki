@@ -1,5 +1,5 @@
 # Scraper
-
+> STATUS: FOR DISCUSSION
 When the scraper has finished running:
 - For any new Ariba records, or any records for which the size of the ZIP file doesn't match its file size last time the script ran:
 	- Ariba files (unzipped) have been downloaded and saved to Google Drive in a folder following the format specified below
