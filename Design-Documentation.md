@@ -10,7 +10,7 @@ When the scraper has finished running:
 - For any new OCDS records which haven't already been sent to the DB API: send the data to the DB API
 - For any OCDS records which don't match the data we have ion our DB, send the data to the DB API
 - A single CSV(?) file containing the ZIP file size for each Ariba record is updated on Google Drive
-- ?A log file on Google Drive is appended, listing: 
+- Output a log to a new slack channel, including:
 	- Date/time, "ID" of host running the scraper
 	- Any errors encountered
 		- Including records founds in Ariba and not OCDS, or vice versa
