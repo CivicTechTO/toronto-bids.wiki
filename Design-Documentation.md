@@ -1,5 +1,5 @@
 # System
-![diagram](https://drive.google.com/file/d/1So7Ikzz8_rmTCEvMxuxd83pcM1v2gqSL/view?usp=share_link)
+![diagram](https://drive.google.com/file/d/1So7Ikzz8_rmTCEvMxuxd83pcM1v2gqSL/view)
 
 
 
