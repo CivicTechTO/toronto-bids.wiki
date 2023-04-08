@@ -1,6 +1,6 @@
 # Apr 4 2023: 
 [notes](https://civictechto.slack.com/archives/C04C6FPJDD4/p1680652980221999)
-- DECISION: Google Drive folder naming: My Drive / TO bids now / [docid]
+- DECISION: Google Drive folder naming: My Drive / data / [docid]
 	- other fields (scrape timestamp, ID of host) are saved as metadata
 
 # Mar 28 2023: 
