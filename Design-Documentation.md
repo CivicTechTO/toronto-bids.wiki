@@ -17,10 +17,3 @@ When the scraper has finished running:
 	- New records added (UID)
 	- Records/files updated (UID and old + new ZIP file sizes)
 
-# Google Drive folder structure
-> Status: FOR DISCUSSION
-
-Options:
-- My Drive / TO bids now / [docid]-[yyyymmddhhmm of scrape]
-- My Drive / TO bids now / [docid] / [yyyymmddhhmm of scrape]
-- My Drive / TO bids now / [docid]-[yyyymmddhhmm of scrape]-[ID of host]
