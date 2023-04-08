@@ -1,5 +1,5 @@
 # System
-![diagram](https://drive.google.com/file/d/1So7Ikzz8_rmTCEvMxuxd83pcM1v2gqSL/view)
+![diagram](https://lh3.googleusercontent.com/drive-viewer/AAOQEOQ_-LQ6mC5bR-Y3IeFIdmAeVGggGpzt2jHoTZ7WdBkNb2Zguav2Byg3eoyTmklo4KJULoV3h1bM7zJ8qy3sINuFUdvDoA=w2880-h1592)
 
 
 
