@@ -4,7 +4,8 @@ Pursuant to the Freedom of Information and Protection of Privacy Act (FIPPA), I 
 
 Specifically, I am seeking access to the following:
 
-    The original procurement bid document "Request for Quotations for Custom Bike Rings for The Eglinton Way BIA," including any attachments provided as part of the bid package.
-    Any related documents, such as specifications, designs, or requirements for the custom bike rings, that were provided to prospective suppliers as part of the call for quotations.
+1. The original procurement bid document "Request for Quotations for Custom Bike Rings for The Eglinton Way BIA," including any attachments provided as part of the bid package.
+
+2. Any related documents, such as specifications, designs, or requirements for the custom bike rings, that were provided to prospective suppliers as part of the call for quotations.
 
 I would appreciate receiving this information in electronic format, preferably as PDF documents, sent to my email address provided above. If electronic delivery is not possible, please provide the records in paper format by mail.
