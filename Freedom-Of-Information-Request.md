@@ -1,21 +1,10 @@
--- FOE Draft Request will go here -- 
+Dear City of Toronto Freedom of Information Office,
 
-To Whom It May Concern,
+Pursuant to the Freedom of Information and Protection of Privacy Act (FIPPA), I am writing to request access to records relating to the procurement bid "Request for Quotations for Custom Bike Rings for The Eglinton Way BIA," which was served to prospective suppliers on SAP Ariba under the Document ID "Doc3599310263."
 
-I am writing to request information under the Municipal Freedom of Information and Protection of Privacy Act (MFIPPA). I am seeking access to two sets of bids submitted to the City of Toronto, one before the implementation of the SAP Ariba platform and the other after the implementation. I am also requesting all appendices and call documents related to these bids.
+Specifically, I am seeking access to the following:
 
-Specifically, I am seeking the following information:
+    The original procurement bid document "Request for Quotations for Custom Bike Rings for The Eglinton Way BIA," including any attachments provided as part of the bid package.
+    Any related documents, such as specifications, designs, or requirements for the custom bike rings, that were provided to prospective suppliers as part of the call for quotations.
 
-A bid and supporting documents submitted to the City of Toronto prior to the implementation of the SAP Ariba platform.
-A bid and supporting documents submitted to the City of Toronto after the implementation of the SAP Ariba platform.
-All appendices and call documents related to the bids mentioned above.
-I request that the information be provided in an electronic format, if possible.
-
-
-I look forward to your response within the time frame required by MFIPPA.
-
-Thank you for your attention to this matter.
-
-Sincerely,
-
-[Your Name]
+I would appreciate receiving this information in electronic format, preferably as PDF documents, sent to my email address provided above. If electronic delivery is not possible, please provide the records in paper format by mail.
